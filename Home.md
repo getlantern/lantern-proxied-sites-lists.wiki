@@ -8,4 +8,4 @@ Please see https://github.com/getlantern/lantern/wiki/Proxied-sites-configuratio
 
 * [[Default Proxied Sites List]]
 * [[Nariman's list for Iran]]
-* [[Gaius's list for China]]
+* [[Autoproxy list for China]]
