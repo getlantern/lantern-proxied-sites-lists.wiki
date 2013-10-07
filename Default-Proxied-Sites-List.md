@@ -1,4 +1,7 @@
-This is the default proxied sites list that ships with Lantern as of 2013-09-04:
+This is the default proxied sites list that ships with Lantern as of 2013-09-04. The latest (not yet released) version can be found at:
+
+https://github.com/getlantern/lantern/blob/master/src/main/java/org/lantern/Whitelist.java#L25
+
 
 ```plaintext
 30mail.net
