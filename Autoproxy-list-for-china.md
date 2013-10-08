@@ -2103,7 +2103,6 @@ turbotwitter.com
 twitvid.com
 199.59.148.20
 t.co
-|https:
 twt.tl
 twimg.com
 twitter.com
@@ -2128,7 +2127,6 @@ twyac.org
 tycool.com
 tynsoe.org
 tzangms.com
-ypepad
 typepad.com
 blog.expofutures.com
 legaltech.law.com
@@ -2481,7 +2479,6 @@ youtube-nocookie.com
 youtubecn.com
 youversion.com
 blog.youxu.info
-Youtube CDN
 ytimg.com
 ytht.net
 yuanming.net
@@ -2528,4 +2525,3 @@ zuo.la
 zuola.com
 zvereff.com
 zyzc9.com
-```
