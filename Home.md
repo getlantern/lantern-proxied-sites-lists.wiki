@@ -8,5 +8,5 @@ Please see https://github.com/getlantern/lantern/wiki/Proxied-sites-configuratio
 
 * [[Default Proxied Sites List]]
 * [[Autoproxy list for China]]
-* [[Alkasir lists]] Just Iran right now, more may come soon.
+* [[Alkasir lists]] - Just Iran right now, more may come soon.
 * [[Nariman's list for Iran]]
