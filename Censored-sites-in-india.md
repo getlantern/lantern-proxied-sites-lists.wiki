@@ -1,3 +1,3 @@
-imagebam.com
-imgchili.com
-intporn.com
+* imagebam.com
+* imgchili.com
+* intporn.com
