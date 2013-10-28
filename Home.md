@@ -16,3 +16,4 @@ Please see the [Lantern Sharing documentation](https://github.com/getlantern/lan
 * [[Autoproxy list for China]]
 * [[Alkasir lists]] - Just Iran right now, more may come soon.
 * [[Nariman's list for Iran]]
+* [[Censored sites in India]] (warning, NSFW)
