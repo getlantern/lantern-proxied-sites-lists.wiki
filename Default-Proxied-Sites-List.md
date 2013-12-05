@@ -2,7 +2,7 @@ This is the default proxied sites list that ships with Lantern as of 2013-09-04.
 
 https://github.com/getlantern/lantern/blob/master/src/main/java/org/lantern/Whitelist.java#L25
 
-
+play.google.com
 ```plaintext
 tube8.com/
 scmpchinese.com
