@@ -53,6 +53,7 @@ friendfeed.com
 getlantern.org
 github.com
 globalvoicesonline.org
+glwiz.com
 google.com
 googleusercontent.com
 gooya.com
