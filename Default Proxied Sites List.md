@@ -1,10 +1,12 @@
 This is the default proxied sites list that ships with Lantern as of 2013-09-04. The latest (not yet released) version can be found at:
 
 https://github.com/getlantern/lantern/blob/master/src/main/java/org/lantern/Whitelist.java#L25
-
+188bet.com
+bet365.com
+m88sb.com
+macauslot.com
 play.google.com
-```plaintext
-tube8.com/
+tube8.com
 scmpchinese.com
 30mail.net
 881903.com
