@@ -57,6 +57,7 @@ github.com
 globalvoicesonline.org
 glwiz.com
 google.com
+google.com.ph
 googleusercontent.com
 gooya.com
 greatfire.org
@@ -126,6 +127,9 @@ www.am730.com.hk
 www.newcenturynews.com
 youtube.com
 www.pinterest.com
+yahoo.com
+y3.com
+y8.com
 yzzk.com
 xvideos.com
 shtyle.fm
